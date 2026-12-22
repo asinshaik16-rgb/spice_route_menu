@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17120f" />
+  <title>Spice Route | Digital Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SPICE ROUTE<small>THE ROYAL TABLE</small></span></a>
+    <div class="top-note"><span class="live-dot"></span> Freshly prepared · Served with love</div>
+    <a class="order-pill" href="#menu">Explore menu <span>↓</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE MORE FLAVOUR. A LOT MORE JOY.</p>
+        <h1>Good food.<br><em>Great moments.</em></h1>
+        <p class="hero-description">From slow-cooked biryani to cool, minty mojitos, find your next favourite at our table.</p>
+        <a class="primary-btn" href="#menu">Discover the menu <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a restaurant meal">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="food-plate"><div class="plate-inner"><span class="food-emoji">🍛</span><span class="garnish">✦</span></div></div>
+        <div class="floating-tag tag-top">MADE WITH ❤️</div><div class="floating-tag tag-bottom">A FEAST TO REMEMBER</div>
+      </div>
+      <div class="hero-foot"><span>01 / THE MENU</span><span>SCROLL TO TASTE</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE · CHOOSE · ENJOY</p><h2>The menu<span>.</span></h2></div>
+        <p class="section-side">A table full of favourites,<br>made for sharing and savouring.</p>
+      </div>
+      <div class="menu-toolbar">
+        <div class="category-tabs" id="categoryTabs" aria-label="Menu categories"></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Find a dish..." /></label>
+      </div>
+      <div class="menu-layout">
+        <div id="menuGrid" class="menu-grid"></div>
+        <aside class="order-card">
+          <div class="order-card-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Order summary</h3></div><span class="basket-icon">🛍️</span></div>
+          <div id="cartItems" class="cart-items"><div class="empty-cart"><span>🥢</span><strong>Your table is waiting</strong><small>Add a dish to get started.</small></div></div>
+          <div class="bill-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+          <div class="bill-line muted"><span>Taxes (5%)</span><span id="tax">₹0</span></div>
+          <div class="bill-total"><span>Total</span><strong id="total">₹0</strong></div>
+          <button id="checkoutBtn" class="checkout-btn" disabled>Continue to billing <span>→</span></button>
+          <p class="secure-note">✦ Your order, prepared with care.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SPICE ROUTE<small>THE ROYAL TABLE</small></span></a><p>Good meals become great memories. Thank you for being here.</p><span>© 2026 SPICE ROUTE</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

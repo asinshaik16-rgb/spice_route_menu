@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Billing | Spice Route</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
+<body class="billing-page">
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SPICE ROUTE<small>THE ROYAL TABLE</small></span></a><a class="order-pill" href="index.html">← Back to menu</a></header>
+<main class="billing-wrap">
+  <div class="billing-intro"><p class="eyebrow">JUST ONE LAST STEP</p><h1>Let's make it<br><em>official.</em></h1><p>Review your order and enter your details to complete your visit.</p></div>
+  <div class="billing-columns">
+    <section class="panel"><p class="eyebrow">01 / YOUR DETAILS</p><h2>Billing information</h2>
+      <form id="billingForm">
+        <label>Full name<input name="customerName" type="text" placeholder="Your name" required minlength="2"></label>
+        <label>Mobile number<input name="phone" type="tel" placeholder="10-digit mobile number" required pattern="[0-9]{10}" maxlength="10"></label>
+        <label>Table number <input name="table" type="text" placeholder="e.g. 08" required></label>
+        <label>Payment method<select name="payment" required><option value="">Choose payment method</option><option>Cash at counter</option><option>UPI at counter</option><option>Card at counter</option></select></label>
+        <button class="checkout-btn" type="submit">Place order <span>→</span></button>
+        <p class="form-hint">Demo checkout: payment is recorded as a preference. No money is collected online.</p>
+      </form>
+    </section>
+    <aside class="panel invoice-panel"><p class="eyebrow">02 / ORDER REVIEW</p><h2>Your bill</h2><div id="billingItems"></div><div class="bill-line"><span>Subtotal</span><strong id="billingSubtotal"></strong></div><div class="bill-line muted"><span>Taxes (5%)</span><span id="billingTax"></span></div><div class="bill-total"><span>Amount due</span><strong id="billingTotal"></strong></div></aside>
+  </div>
+</main>
+<script src="billing.js"></script>
+</body></html>
